@@ -1,7 +1,7 @@
 ## Olá! Eu sou o Gabriel Erick!
 
 
-<p align="center">Estudante de Análise e Desenvolvimento de Sistemas na Unimar de Marília. Atualmente Estudo sobre PHP, Laragon e utilizo essas tecnologias na construção de projetos pessoais inovadores.
+<p align="center">Estudante de Análise e Desenvolvimento de Sistemas na Unimar de Marília. Atualmente Estudo sobre PHP, Laravel e utilizo essas tecnologias na construção de projetos pessoais inovadores.
 Estou constantemente atualizando meus conhecimentos e buscando novos desafios na área de tecnologia. Tenho paixão por aprender e aplicar esses conhecimentos para criar soluções úteis e transformadoras.
   
 #
